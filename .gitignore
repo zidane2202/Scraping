@@ -1,0 +1,23 @@
+# Secrets & fiches personnelles (NE JAMAIS COMMITER)
+.env
+fiche.env
+**/fiche.env
+
+# Environnements virtuels & Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Fichiers fournis par l'enseignant & journaux locaux du serveur
+Librairie_Wouri/
+Exemples_Scraping_M1/
+Sujet_TP_Observatoire_Wouri.pdf
+
+# Fichiers temporaires
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

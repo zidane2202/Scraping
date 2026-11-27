@@ -1,0 +1,32 @@
+# Requests, Beautiful Soup, lxml
+requests
+beautifulsoup4
+lxml
+
+# Scrapy
+scrapy
+scrapy-playwright
+
+# Automatisation de navigateur
+playwright
+selenium
+
+# Clients HTTP asynchrones / avancés
+httpx2
+aiohttp
+curl_cffi
+
+# Données, validation, documents et stockage
+pydantic
+pypdf
+pdfplumber
+trafilatura
+docling
+pymongo
+reportlab
+python-dotenv
+
+# Production, robustesse et tests
+tenacity
+APScheduler
+pytest
