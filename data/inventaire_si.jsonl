@@ -1,6 +1,6 @@
 {"produit": "nginx", "libelle": "Serveur Web nginx", "version": "1.24.0", "serveur": "srv-web-01", "exposition": "Internet"}
 {"produit": "python", "libelle": "Python (application de la boutique)", "version": "3.9.21", "serveur": "srv-fichiers", "exposition": "interne"}
-{"produit": "php", "libelle": "PHP (ancien site vitrine)", "version": "8.1.33", "serveur": "srv-web-01", "exposition": "Internet"}
+{"produit": "php", "libelle": "PHP (ancien site vitrine)", "version": "7.4.33", "serveur": "srv-web-01", "exposition": "Internet"}
+{"produit": "ubuntu", "libelle": "Système Ubuntu Server", "version": "20.04", "serveur": "srv-web-01", "exposition": "Internet"}
 {"produit": "openssl", "libelle": "Bibliothèque OpenSSL", "version": "3.0.17", "serveur": "srv-web-01", "exposition": "Internet"}
-{"produit": "redis", "libelle": "Cache Redis", "version": "8.2.1", "serveur": "srv-web-01", "exposition": "Internet"}
-{"produit": "wordpress", "libelle": "WordPress (blog)", "version": "6.2.6", "serveur": "srv-blog", "exposition": "Internet"}
+{"produit": "redis", "libelle": "Cache Redis", "version": "7.2.10", "serveur": "srv-web-01", "exposition": "Internet"}

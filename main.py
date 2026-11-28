@@ -37,6 +37,8 @@ def main():
 
         print(f"[1/6] Mission 3 — Playwright (connexion {MATRICULE}, factures PDF, inventaire JS, logs)...")
         dsi = collecter_client_et_dsi(db)
+        if dsi.get("session_cookie"):
+            http.session.cookies.set("session_wouri", dsi["session_cookie"])
         print(f"      Catégorie suivie : {dsi['categorie_suivie']} | Factures : {len(dsi['factures'])} | Composants : {len(dsi['inventaire'])}")
 
         print("[2/6] Mission 2 — Collecte paginée du catalogue et des fiches livres...")

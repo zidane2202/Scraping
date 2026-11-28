@@ -11,10 +11,13 @@ __pycache__/
 *$py.class
 .pytest_cache/
 
-# Fichiers fournis par l'enseignant & journaux locaux du serveur
+# Fichiers fournis par l'enseignant & journaux bruts locaux
 Librairie_Wouri/
 Exemples_Scraping_M1/
 Sujet_TP_Observatoire_Wouri.pdf
+data/factures/
+data/*.log
+data/resume_run.json
 
 # Fichiers temporaires
 *.tmp

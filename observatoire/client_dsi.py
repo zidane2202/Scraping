@@ -187,6 +187,7 @@ def collecter_client_et_dsi(db: BaseObservatoire) -> dict:
         chemin_me = DATA_DIR / "mes-acces.log"
         chemin_me.write_text(_get_poli(context, urljoin(BASE_URL, ROUTES["log_mes_acces"])).text(), encoding="utf-8")
 
+        cookies = {c["name"]: c["value"] for c in context.cookies()}
         browser.close()
 
     db.sauver_factures(factures)
@@ -203,4 +204,5 @@ def collecter_client_et_dsi(db: BaseObservatoire) -> dict:
         "api_detectee": api_chemin,
         "nb_requetes": nb_req,
         "nb_429": nb_429,
+        "session_cookie": cookies.get("session_wouri", ""),
     }
