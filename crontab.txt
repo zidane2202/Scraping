@@ -1,0 +1,7 @@
+# Planification quotidienne de l'Observatoire du SI de la Librairie Wouri (Volet ASI - base)
+# Exécution tous les matins à 07h00 (heure locale) avec journalisation dans data/logs/cron.log.
+# Installation sous Linux / WSL : crontab crontab.txt
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+
+0 7 * * * cd /mnt/c/Users/zidane/Documents/VENV/Scraping && .venv/bin/python main.py >> data/logs/cron.log 2>&1
